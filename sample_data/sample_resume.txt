@@ -1,0 +1,20 @@
+JOHN DOE
+john.doe@email.com | github.com/johndoe
+
+SUMMARY
+Python developer passionate about AI, NLP, and building data-driven applications.
+
+SKILLS
+Python, pandas, scikit-learn, nltk, machine learning, SQL, git, docker, AWS, Streamlit, communication, agile
+
+EXPERIENCE
+Junior Data Analyst | TechCorp | 2023–Present
+- Built dashboards with pandas and Python reducing report time by 30%
+- Applied NLP tokenization for customer feedback analysis
+- Collaborated in Agile sprints with cross-functional teams
+
+PROJECTS
+Resume Keyword Tool — TF-IDF similarity with scikit-learn and Streamlit UI
+
+EDUCATION
+B.S. Computer Science, State University, 2023

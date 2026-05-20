@@ -1,0 +1,17 @@
+Software Engineer — Machine Learning / NLP
+
+We are looking for a Software Engineer with strong Python skills and experience in NLP, machine learning, and data analytics.
+
+Requirements:
+- 2+ years Python development
+- Experience with pandas, scikit-learn, and NLP libraries (NLTK, spaCy, or transformers)
+- Familiarity with LLMs, prompt engineering, or RAG pipelines
+- Streamlit or Flask for building ML demos
+- SQL and data visualization (Tableau or Power BI)
+- Git, Docker, and cloud (AWS preferred)
+- Strong communication and teamwork in Agile/Scrum environments
+
+Nice to have:
+- OpenAI API integration
+- Deep learning with PyTorch or TensorFlow
+- CI/CD and Kubernetes
